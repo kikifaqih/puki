@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f5f7fa">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="kikiBudget">
+  <link rel="apple-touch-icon" href="icon-180.png">
+  <meta name="description" content="kikiBudget - aplikasi pengelolaan keuangan pribadi.">
+  <title>kikiBudget</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#dashboard" aria-label="kikiBudget beranda">
+        <span class="brand-mark">k</span>
+        <span>kiki<span class="brand-light">Budget</span></span>
+      </a>
+      <div class="topbar-actions">
+        <button class="icon-btn" type="button" data-action="quick-add" aria-label="Tambah transaksi" title="Tambah transaksi"><span class="icon plus"></span></button>
+        <button class="avatar-btn" type="button" data-page="settings" aria-label="Pengaturan">K</button>
+      </div>
+    </header>
+
+    <main id="main" class="main-content" tabindex="-1"></main>
+
+    <nav class="bottom-nav" aria-label="Navigasi utama">
+      <button data-page="dashboard" class="nav-item active"><span class="nav-icon i-home"></span><span>Home</span></button>
+      <button data-page="transactions" class="nav-item"><span class="nav-icon i-list"></span><span>Transaksi</span></button>
+      <button data-action="quick-add" class="nav-add" aria-label="Tambah transaksi"><span class="icon plus"></span></button>
+      <button data-page="budget" class="nav-item"><span class="nav-icon i-wallet"></span><span>Budget</span></button>
+      <button data-page="savings" class="nav-item"><span class="nav-icon i-target"></span><span>Tabungan</span></button>
+    </nav>
+  </div>
+
+  <div id="modal-root"></div>
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
